@@ -1,0 +1,87 @@
+\documentclass[10.0pt,a4paper,sans]{moderncv}
+\usepackage[scale=0.92, top=0.9cm, bottom=0.9cm]{geometry} 
+\usepackage{enumitem}
+\setlist[itemize]{itemsep=0pt, topsep=1pt, parsep=0pt}
+
+\usepackage{fontspec}
+\setmainfont{Liberation Sans}
+\setsansfont{Liberation Sans}
+
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+\name{Иван}{Игнашов}
+\title{Разработчик C++}
+\address{}{Санкт-Петербург}
+\email{i.ignashov@yandex.ru}
+\social[telegram]{SkyToss}
+\social[github]{Ytirity}
+
+\quote{
+    Backend-разработчик с опытом разработки/поддержки микросервисов и десктопного ПО на C++.
+}
+
+\begin{document}
+\nopagenumbers{}
+
+\makecvtitle
+
+% ========== ОПЫТ ==========
+\section{Опыт работы}
+
+\cventry{10.2023 -- 03.2026}{Яндекс (ООО "Яндекс.Технологии")}{Backend-разработчик}{}{}{
+Разработка микросервисов в команде рекламных и промо-инструментов Яндекс.Лавки.\\
+Стек: C++17/20 (userver), PostgreSQL, REST, gRPC, Grafana, Python (тесты).
+\begin{itemize}
+  \item Разработка и поддержка микросервисов на C++ (userver, работа с PostgreSQL, REST/gRPC-ручки).
+  \item Написание интеграционных и e2e-тестов (Python, pytest).
+  \item Настройка мониторинга для разрабатываемых фичей в Grafana: технические и бизнес-метрики, алерты.
+  \item Дежурства в ротации on-call: разбор инцидентов, пост-мортемы.
+\end{itemize}
+\textbf{Избранные кейсы:}
+\begin{itemize}
+  \item Спроектировал и самостоятельно разработал (Python) внутренний микросервис с интеграцией через Telegram-бота.
+  \item Регулярно оформлял RFC / дизайн-документы по новым фичам, защищал решения на архитектурных ревью.
+  \item Проработал бэкенд-часть промо-кампании "Весна в Лавке 2026". Итог - новая страница "магазин монет" в приложении.
+\end{itemize}
+}
+
+\cventry{06.2021 -- 09.2023}{АО «ВНИИРА»}{Инженер-программист}{}{}{
+Разработка ПО для систем управления воздушным движением.\\
+Стек: C/C++, Qt 4/5, QML, QMake, Linux, MySQL, Git, SVN.
+\begin{itemize}
+  \item Разработка и поддержка GUI- и CLI-приложений под Linux на C++/Qt; написание юнит-тестов (QtTest)
+  \item Модернизация унаследованного кода: миграция приложений с Qt4 на Qt5; поддержка легаси-кода на C.
+  \item Работа с межпроцессным взаимодействием и многопоточностью в приложениях.
+\end{itemize}
+\textbf{Избранные кейсы:}
+\begin{itemize}
+  \item Поддержал новые типы геометрических фигур (круг, эллипс, буфер вокруг ломаной) при задании зон на карте: конвертация в координатные последовательности для отрисовки.
+  \item Провёл оценку совместимости приложений с различными дистрибутивами Linux (Ubuntu, CentOS, Astra Linux).
+\end{itemize}
+}
+
+%\cventry{10.2020 -- 01.2021}{Wärtsilä Digital Technologies}{Младший инженер-программист}{}{}{Backend-разработка на C++.}
+
+% ========== ОБРАЗОВАНИЕ ==========
+\section{Образование}
+
+\cventry{2015 -- 2019}{Университет ИТМО}{ФИТиП}{Бакалавриат}{}
+  {Профиль: Математические модели и алгоритмы в разработке ПО.}
+\cventry{2019 -- 2022}{Университет ИТМО}{ФИТиП}{Магистратура (неоконч.)}{}
+  {Профиль: Программирование и искусственный интеллект.}
+
+%\cvitem{Публикации}{Статья и устный доклад на международной конференции GECCO 2019 по теме ВКР: \emph{"Illustrating the trade-off between time, quality, and success probability in heuristic search"} (соавт. M. Buzdalov, A. Buzdalova, C. Doerr).}
+\cvitem{Публикации}{Доклад на международной конференции GECCO 2019 по теме ВКР.}
+
+% ========== НАВЫКИ ==========
+\section{Навыки}
+\cvitem{Языки}{C++, Python (тесты, скрипты), SQL}
+\cvitem{Фреймворки}{userver, Qt 4/5 (QML), pytest}
+\cvitem{Базы данных}{PostgreSQL, MySQL}
+\cvitem{Технологии}{REST, gRPC, брокеры сообщений}
+\cvitem{Инструменты}{Git, SVN, QMake, Docker, Grafana, Linux}
+\cvitem{Английский}{Upper-Intermediate (Свободное чтение технической документации)}
+\cvitem{Прочее}{Опыт разработки с AI-ассистентами (Cursor),  Открыт к освоению Go}
+
+\end{document}
